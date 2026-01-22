@@ -1,0 +1,16 @@
+#include <stdio.h>
+
+int main() {
+    int a = 10;
+    float b =5.5;
+    char c = 'A';
+    const int PI = 3;
+    printf("te %d testtt  %.2f hellooo %c %d",a,b,c,PI);// Write C code here
+
+    return 0;
+}
+
+
+te 10 testtt  5.50 hellooo A 3
+
+=== Code Execution Successful ===
